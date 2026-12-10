@@ -33,9 +33,10 @@ Script que permite buscar datos de contacto y personas de referencia de la Polic
 - `-h, --ayuda`: Mostrar esta ayuda
 
 ## Datos Incluidos
-- Policía Local de Cáceres (Oficina principal)
-- Jefe de Patrulla (Comandancia)
-- Oficina de Atención Ciudadana (Atención al público)
-- Emergencias (Emergencias generales)
-- Tráfico y Vialidad (Control de tráfico)
-- Unidad de Policía Juvenil (Atención a menores)
+
+- Policía Local de Cáceres — Jefatura (Avda. Ferrocarril s/n, 10005 Cáceres): 927 629 055
+- Policía Local de Cáceres — Urgencias: 092
+- Policía Local de Cáceres — Fax de la Jefatura: 927 240 141
+- Emergencias: 112
+
+Fuente: https://www.ayto-caceres.es/ciudadania/policia-local/ (sin email publicado en la fuente oficial; sin datos inventados).

@@ -32,10 +32,11 @@ Paramámetros de llinia de comandu
 - `-t, --tipo`: Buscar pol tipu
 - `-h, --ayuda`: Mostrar esta ayuda
 
-Datos incluéntos
-- Policía Local de Caceres (Oficina principal)
-- Jefe de Patrulla (Comandancia)
-- Oficina de Atención Ciudadana (Atención al públicu)
-- Emergencies (Emerxencias generals)
-- Tráfico y Vialidia (Control de traficu)
-- Unidad de Policía Juvenil (Atención a menores)
+## Datos Incluidos
+
+- Policía Local de Cáceres — Xefatura (Avda. Ferrocarril s/n, 10005 Cáceres): 927 629 055
+- Policía Local de Cáceres — Urxencies: 092
+- Policía Local de Cáceres — Fax de la Xefatura: 927 240 141
+- Emerxencies: 112
+
+Fonte: https://www.ayto-caceres.es/ciudadania/policia-local/ (ensin e-mail publicáu na fonte oficial; ensin datos inventaos).

@@ -52,7 +52,7 @@ Adibidea: `dotnet run -- -b Jefe` ("Jefe de Patrulla" bilatuko du)
 Email oso oso definitutako kontaktu bilatzea:
 
 **Windows:** `dotnet run -- -e <email>`
-Adibidea: `dotnet run -- -e pollocal@caceres.es`
+Adibidea: `dotnet run -- -e texto-a-buscar`
 
 ### Tipolako Bilaketa
 Entitate tipolako filtroa baliozari:
@@ -72,31 +72,22 @@ Adibidea: `dotnet run -- -t Office` (ofizinetik bilatuko du)
 
 ## Daten Erakuntza
 
-Scripta Police Local de Cáceres menpe data presentatzen du:
+Scriptak iturri ofizialean egiaztatutako datu hauek ditu (https://www.ayto-caceres.es/ciudadania/policia-local/):
 
-1. **Policía Local de Cáceres** (Ofizina lehenengoak)
-   - Tel.: 600 123 456
-   - Email: pollocal@caceres.es
+1. **Cáceresko Polizia Lokala — Egoitza** (Avda. Ferrocarril s/n, 10005 Cáceres)
+   - Telefonoa: 927 629 055
+   - Posta: (iturri ofizialean argitaratu gabe)
+2. **Cáceresko Polizia Lokala — Larrialdiak**
+   - Telefonoa: 092
+   - Posta: (iturri ofizialean argitaratu gabe)
+3. **Cáceresko Polizia Lokala — Fax**
+   - Telefonoa: 927 240 141
+   - Posta: (iturri ofizialean argitaratu gabe)
+4. **Larrialdiak**
+   - Telefonoa: 112
+   - Posta: (iturri ofizialean argitaratu gabe)
 
-2. **Jefe de Patrulla** (Komandanzia)
-   - Tel.: 600 789 012
-   - Email: jefe@pollocalcaceres.es
-
-3. **Oficina de Atención Ciudadana** (Publicoaren atentiona)
-   - Tel.: 927 123 456
-   - Email: atencion@caceres.es
-
-4. **Emergencies** (Generikoak emergenzietan)
-   - Tel.: 112
-   - Email: 112@español.es
-
-5. **Tráfico y Vialidad** (Boulevarderako kontrolua)
-   - Tel.: 600 345 678
-   - Email: traffic@pollocalcaceres.es
-
-6. **Unidad de Policía Juvenil** (Menor-atention)
-   - Tel.: 600 901 234
-   - Email: juvenil@pollocalcaceres.es
+> Izen edo telefonorik asmatu gabe: Cáceresko Udalaren datuak bakarrik.
 
 ## Personalizazioa
 

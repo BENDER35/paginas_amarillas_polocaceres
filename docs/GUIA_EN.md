@@ -52,7 +52,7 @@ Example: `dotnet run -- -b Chief` (will search for "Chief of Patrol")
 To find a specific contact by email:
 
 **Windows:** `dotnet run -- -e <email>`
-Example: `dotnet run -- -e pollocal@caceres.es`
+Example: `dotnet run -- -e texto-a-buscar`
 
 ### Search by Type
 To filter by entity type:
@@ -72,31 +72,22 @@ Example: `dotnet run -- -t Office` (will search for offices)
 
 ## Data Structure
 
-The script contains the following information from the Policía Local de Cáceres:
+The script contains the following data verified on the official source (https://www.ayto-caceres.es/ciudadania/policia-local/):
 
-1. **Policía Local de Cáceres** (Main Office)
-   - Phone: 600 123 456
-   - Email: pollocal@caceres.es
-
-2. **Chief of Patrol** (Commandancy)
-   - Phone: 600 789 012
-   - Email: jefe@pollocalcaceres.es
-
-3. **Citizen Attention Office** (Public Attention)
-   - Phone: 927 123 456
-   - Email: atencion@caceres.es
-
-4. **Emergencies** (General Emergencies)
+1. **Local Police of Cáceres — Headquarters** (Avda. Ferrocarril s/n, 10005 Cáceres)
+   - Phone: 927 629 055
+   - Email: (not published on the official source)
+2. **Local Police of Cáceres — Urgencies**
+   - Phone: 092
+   - Email: (not published on the official source)
+3. **Local Police of Cáceres — Headquarters Fax**
+   - Phone: 927 240 141
+   - Email: (not published on the official source)
+4. **Emergencies**
    - Phone: 112
-   - Email: 112@español.es
+   - Email: (not published on the official source)
 
-5. **Traffic and Road Traffic** (Traffic Control)
-   - Phone: 600 345 678
-   - Email: traffic@pollocalcaceres.es
-
-6. **Juvenile Police Unit** (Minor Attention)
-   - Phone: 600 901 234
-   - Email: juvenil@pollocalcaceres.es
+> No invented names or phone numbers: only data published by the Cáceres City Council.
 
 ## Customization
 

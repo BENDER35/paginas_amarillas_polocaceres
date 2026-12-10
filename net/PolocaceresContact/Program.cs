@@ -2,15 +2,13 @@
 
 class Program
 {
-    // Datos de contacto de la Policía Local de Cáceres (basado en directorios públicos)
+    // Datos verificados en la fuente oficial: https://www.ayto-caceres.es/ciudadania/policia-local/
     static readonly List<Contacto> contactos = new()
     {
-        new Contacto("Policía Local de Cáceres", "600 123 456", "pollocal@caceres.es", "Oficina principal"),
-        new Contacto("Jefe de Patrulla", "600 789 012", "jefe@pollocalcaceres.es", "Comandancia"),
-        new Contacto("Oficina de Atención Ciudadana", "927 123 456", "atencion@caceres.es", "Atención al público"),
-        new Contacto("Emergencias", "112", "112@español.es", "Emergencias generales"),
-        new Contacto("Tráfico y Vialidad", "600 345 678", "traffic@pollocalcaceres.es", "Control de tráfico"),
-        new Contacto("Unidad de Policía Juvenil", "600 901 234", "juvenil@pollocalcaceres.es", "Atención a menores")
+        new Contacto("Policía Local de Cáceres — Jefatura (Avda. Ferrocarril s/n, 10005 Cáceres)", "927 629 055", "", "Jefatura"),
+        new Contacto("Policía Local de Cáceres — Urgencias", "092", "", "Urgencias"),
+        new Contacto("Policía Local de Cáceres — Fax de la Jefatura", "927 240 141", "", "Fax"),
+        new Contacto("Emergencias", "112", "", "Emergencias generales")
     };
 
     static void Main(string[] args)
@@ -69,7 +67,7 @@ class Program
         Console.WriteLine("\nOpciones:");
         Console.WriteLine("  -a, --all       Mostrar todos los contactos");
         Console.WriteLine("  -b, --buscar    Buscar por nombre/descripción (ej: -b Jefe)");
-        Console.WriteLine("  -e, --email     Buscar por email (ej: -e pollocal@caceres.es)");
+        Console.WriteLine("  -e, --email     Buscar por email (ej: -e texto-a-buscar)");
         Console.WriteLine("  -t, --tipo      Buscar por tipo (ej: -t Oficina)");
         Console.WriteLine("  -h, --ayuda     Mostrar esta ayuda");
     }

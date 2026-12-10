@@ -33,9 +33,10 @@ Script to search for contact data and reference persons of the Policía Local de
 - `-h, --help`: Show this help
 
 ## Included Data
-- Policía Local de Cáceres (Main Office)
-- Chief of Patrol (Commandancy)
-- Citizen Attention Office (Public Attention)
-- Emergencies (General Emergencies)
-- Traffic and Road Traffic (Traffic Control)
-- Juvenile Police Unit (Minor Attention)
+
+- Local Police of Cáceres — Headquarters (Avda. Ferrocarril s/n, 10005 Cáceres): 927 629 055
+- Local Police of Cáceres — Urgencies: 092
+- Local Police of Cáceres — Headquarters Fax: 927 240 141
+- Emergencies: 112
+
+Source: https://www.ayto-caceres.es/ciudadania/policia-local/ (no email published on the official source; no invented data).

@@ -52,7 +52,7 @@ Adibía: `dotnet run -- -b Jefe` ("Jefe de Patrulla" busca)
 Email definitu pol kontaktu busca:
 
 **Windows:** `dotnet run -- -e <email>`
-Adibía: `dotnet run -- -e pollocal@caceres.es`
+Adibía: `dotnet run -- -e texto-a-buscar`
 
 ### Búsqueda pol Tipu
 Entitate tipu pol filtra:
@@ -72,31 +72,22 @@ Adibía: `dotnet run -- -t Oficina` (oficina busca)
 
 ## Estructura de Datos
 
-La Policía Local de Caceres datos siguiente contiene:
+El script contién los datos siguientes verificaos na fonte oficial (https://www.ayto-caceres.es/ciudadania/policia-local/):
 
-1. **Policía Local de Caceres** (Oficina principal)
-   - Teléfono: 600 123 456
-   - Email: pollocal@caceres.es
+1. **Policía Local de Cáceres — Xefatura** (Avda. Ferrocarril s/n, 10005 Cáceres)
+   - Teléfonu: 927 629 055
+   - E-mail: (ensin publicar na fonte oficial)
+2. **Policía Local de Cáceres — Urxencies**
+   - Teléfonu: 092
+   - E-mail: (ensin publicar na fonte oficial)
+3. **Policía Local de Cáceres — Fax de la Xefatura**
+   - Teléfonu: 927 240 141
+   - E-mail: (ensin publicar na fonte oficial)
+4. **Emerxencies**
+   - Teléfonu: 112
+   - E-mail: (ensin publicar na fonte oficial)
 
-2. **Jefe de Patrulla** (Comandancia)
-   - Teléfono: 600 789 012
-   - Email: jefe@pollocalcaceres.es
-
-3. **Oficina de Atención Ciudadana** (Atención al públicu)
-   - Teléfono: 927 123 456
-   - Email: atencion@caceres.es
-
-4. **Emergencies** (Emerxencias generals)
-   - Teléfono: 112
-   - Email: 112@español.es
-
-5. **Tráfico y Vialidia** (Control de traficu)
-   - Teléfono: 600 345 678
-   - Email: traffic@pollocalcaceres.es
-
-6. **Unidad de Policía Juvenil** (Atención a menores)
-   - Teléfono: 600 901 234
-   - Email: juvenil@pollocalcaceres.es
+> Ensin nomes nin teléfonos inventaos: solo consten los datos publicaos pol Ayuntamientu de Cáceres.
 
 ## Personalización
 
