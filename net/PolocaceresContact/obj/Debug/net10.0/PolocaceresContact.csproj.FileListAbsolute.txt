@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/PolocaceresContact.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/PolocaceresContact.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/PolocaceresContact.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/PolocaceresContact.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/bin/Debug/net10.0/PolocaceresContact
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/bin/Debug/net10.0/PolocaceresContact.deps.json
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/bin/Debug/net10.0/PolocaceresContact.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/bin/Debug/net10.0/PolocaceresContact.dll
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/bin/Debug/net10.0/PolocaceresContact.pdb
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/PolocaceresContact.dll
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/refint/PolocaceresContact.dll
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/PolocaceresContact.pdb
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/PolocaceresContact.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_polocaceres/net/PolocaceresContact/obj/Debug/net10.0/ref/PolocaceresContact.dll
