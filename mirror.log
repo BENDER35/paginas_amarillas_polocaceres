@@ -1,0 +1,50 @@
+[jue 10 dic 2026 12:40:00 CET] Pushed to GitLab
+[jue 10 dic 2026 12:40:00 CET] Failed to push to GitHub
+[jue 10 dic 2026 12:40:12 CET] Failed to push to GitLab
+[jue 10 dic 2026 12:40:12 CET] Failed to push to GitHub
+[jue 10 dic 2026 12:40:18 CET] GitLab: To https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:40:18 CET] GitLab: ! [rejected]        main -> main (non-fast-forward)
+[jue 10 dic 2026 12:40:18 CET] GitLab: error: falló el empuje de algunas referencias a 'https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git'
+[jue 10 dic 2026 12:40:18 CET] GitLab: hint: Updates were rejected because the tip of your current branch is behind
+[jue 10 dic 2026 12:40:18 CET] GitLab: hint: its remote counterpart. If you want to integrate the remote changes,
+[jue 10 dic 2026 12:40:18 CET] GitLab: hint: use 'git pull' before pushing again.
+[jue 10 dic 2026 12:40:18 CET] GitLab: hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[jue 10 dic 2026 12:40:20 CET] GitHub: To github.com:BENDER35/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:40:20 CET] GitHub: d168732..d67a8ef  main -> main
+[jue 10 dic 2026 12:41:21 CET] GitLab: remote:
+[jue 10 dic 2026 12:41:21 CET] GitLab: remote: To create a merge request for dev, visit:
+[jue 10 dic 2026 12:41:21 CET] GitLab: remote:   https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres/-/merge_requests/new?merge_request%5Bsource_branch%5D=dev
+[jue 10 dic 2026 12:41:21 CET] GitLab: remote:
+[jue 10 dic 2026 12:41:21 CET] GitLab: To https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:41:21 CET] GitLab: f4bc852..0a86b0b  dev -> dev
+[jue 10 dic 2026 12:41:23 CET] GitHub: To github.com:BENDER35/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:41:23 CET] GitHub: f4bc852..0a86b0b  dev -> dev
+[jue 10 dic 2026 12:41:57 CET] GitHub: To github.com:BENDER35/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:41:57 CET] GitHub: 0a86b0b..5a2eabf  main -> main
+[jue 10 dic 2026 12:41:57 CET] GitLab: To https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:41:57 CET] GitLab: ! [rejected]        main -> main (non-fast-forward)
+[jue 10 dic 2026 12:41:57 CET] GitLab: error: falló el empuje de algunas referencias a 'https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git'
+[jue 10 dic 2026 12:41:57 CET] GitLab: hint: Updates were rejected because the tip of your current branch is behind
+[jue 10 dic 2026 12:41:57 CET] GitLab: hint: its remote counterpart. If you want to integrate the remote changes,
+[jue 10 dic 2026 12:41:57 CET] GitLab: hint: use 'git pull' before pushing again.
+[jue 10 dic 2026 12:41:57 CET] GitLab: hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[jue 10 dic 2026 12:41:57 CET] Attempting GitLab dev branch push...
+[jue 10 dic 2026 12:41:58 CET] GitLab (dev): error: src refspec dev no concuerda con ninguno
+[jue 10 dic 2026 12:41:58 CET] GitLab (dev): error: falló el empuje de algunas referencias a 'https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git'
+[jue 10 dic 2026 12:42:55 CET] GitHub: To github.com:BENDER35/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:42:55 CET] GitHub:    5a2eabf..f0b012d  main -> main
+[jue 10 dic 2026 12:42:56 CET] GitLab: To https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:42:56 CET] GitLab:    5a2eabf..f0b012d  main -> main
+[jue 10 dic 2026 12:42:56 CET] GitLab main failed, trying dev branch...
+[jue 10 dic 2026 12:42:58 CET] GitLab (dev): remote: 
+[jue 10 dic 2026 12:42:58 CET] GitLab (dev): remote: To create a merge request for dev, visit:        
+[jue 10 dic 2026 12:42:58 CET] GitLab (dev): remote:   https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres/-/merge_requests/new?merge_request%5Bsource_branch%5D=dev        
+[jue 10 dic 2026 12:42:58 CET] GitLab (dev): remote: 
+[jue 10 dic 2026 12:42:58 CET] GitLab (dev): To https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 12:42:58 CET] GitLab (dev):  * [new branch]      dev -> dev
+[jue 10 dic 2026 22:57:21 CET] GitHub: To github.com:BENDER35/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 22:57:21 CET] GitHub:    f0b012d..74bb89d  main -> main
+[jue 10 dic 2026 22:57:23 CET] GitLab: To https://gitlab.com/BENDER_5000/paginas_amarillas_polocaceres.git
+[jue 10 dic 2026 22:57:23 CET] GitLab:    f0b012d..74bb89d  main -> main
+[jue 10 dic 2026 22:57:23 CET] GitLab main failed, trying dev branch...
+[jue 10 dic 2026 22:57:24 CET] GitLab (dev): Everything up-to-date
